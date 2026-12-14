@@ -1,0 +1,20 @@
+{
+  "vocab_size": 4000,
+  "articles": 35,
+  "text_train": {
+    "documents": 2534,
+    "tokens": 208682
+  },
+  "text_val": {
+    "documents": 281,
+    "tokens": 26116
+  },
+  "qa_train": {
+    "documents": 12228,
+    "tokens": 295342
+  },
+  "qa_val": {
+    "documents": 130,
+    "tokens": 2550
+  }
+}

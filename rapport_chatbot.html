@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>TP 10 : explication du chatbot</title>
+<style>
+  @page { size: A4; margin: 18mm 16mm; }
+  body { font: 11pt/1.5 Calibri, "Segoe UI", sans-serif; color: #1a1a1a; }
+  h1 { font-size: 17pt; margin: 0 0 4px; color: #123a63; }
+  h2 { font-size: 13.5pt; margin: 20px 0 6px; color: #123a63; border-bottom: 1px solid #c9d3df; break-after: avoid; }
+  table { border-collapse: collapse; width: 100%; margin: 8px 0; break-inside: avoid; }
+  th, td { border: 1px solid #b9c4d1; padding: 4px 8px; text-align: left; vertical-align: top; }
+  th { background: #eaf0f7; }
+  pre { background: #f3f5f8; padding: 8px 12px; white-space: pre-wrap; break-inside: avoid; font: 10pt Consolas, monospace; }
+  code { font-family: Consolas, monospace; font-size: 10pt; }
+  img { width: 100%; break-inside: avoid; }
+  .note { border-left: 4px solid #c77700; background: #fff6e6; padding: 8px 12px; }
+  .meta { color: #555; }
+</style>
+</head>
+<body>
+
+<h1>Comment fonctionne notre chatbot « symptômes → maladie »</h1>
+<p class="meta">TP 10, Master ISI 2026/2027, Technologie émergente en système d'information<br>
+Université Abdelhamid Ibn Badis de Mostaganem</p>
+
+<p class="note"><b>Projet pédagogique.</b> Ce chatbot ne fait pas de diagnostic et ne remplace pas un médecin.</p>
+
+<h2>1. Principe général</h2>
+<p>Le chatbot repose sur un petit modèle de langage de type GPT, écrit avec PyTorch et entraîné à partir de poids aléatoires, sans modèle préentraîné ni API. Un tel modèle apprend une seule tâche : <b>prédire le token suivant</b> d'un texte. Tout le reste en découle.</p>
+<pre>Texte saisi → tokenizer → nombres → GPT → probabilités du token suivant → réponse</pre>
+
+<h2>Étape 1 : choisir le domaine et constituer le corpus (<code>prepare_data.py</code>)</h2>
+<p>Domaine : la santé. Le corpus contient deux sortes de texte :</p>
+<ul>
+  <li>35 articles de Wikipédia en français (licence CC BY-SA 4.0), pour apprendre la langue et le vocabulaire ;</li>
+  <li>des exemples construits à partir d'une liste de 35 maladies et de leurs symptômes (<code>diseases.py</code>). Chaque exemple prend de 2 à 5 symptômes dans un ordre aléatoire.</li>
+</ul>
+<pre>Symptômes : fièvre élevée, toux sèche, courbatures.
+Maladie : grippe.</pre>
+
+<h2>Étape 2 : nettoyer et découper les données</h2>
+<p>Le programme normalise les caractères et les espaces, supprime les titres, les références, les formules, les lignes courtes et les paragraphes en double. Il sépare ensuite les données d'entraînement et de validation.</p>
+<table>
+  <tr><th>Ensemble</th><th>Documents</th><th>Tokens</th></tr>
+  <tr><td>Texte, entraînement</td><td>2 534</td><td>208 682</td></tr>
+  <tr><td>Texte, validation</td><td>281</td><td>26 116</td></tr>
+  <tr><td>Exemples, entraînement</td><td>12 228</td><td>295 342</td></tr>
+  <tr><td>Exemples, validation</td><td>130</td><td>2 550</td></tr>
+</table>
+
+<h2>Étape 3 : la tokenisation</h2>
+<p>Un tokenizer BPE découpe le texte en morceaux (tokens) : un mot fréquent forme souvent un seul token, un mot rare en forme plusieurs. Son vocabulaire compte 4 000 tokens, appris uniquement sur les données d'entraînement. Chaque token est remplacé par son numéro, et un token <code>&lt;eos&gt;</code> marque la fin de chaque document.</p>
+
+<h2>Étape 4 : l'architecture du modèle (<code>model.py</code>)</h2>
+<table>
+  <tr><th>Composant</th><th>Rôle</th></tr>
+  <tr><td>Embedding des tokens</td><td>Représente chaque token par un vecteur de 128 valeurs.</td></tr>
+  <tr><td>Embedding positionnel</td><td>Ajoute la position du token (128 positions au maximum).</td></tr>
+  <tr><td>Self-attention causale, 4 têtes</td><td>Chaque token regarde les tokens précédents, jamais les suivants, et retient ceux qui comptent.</td></tr>
+  <tr><td>Réseau feed-forward</td><td>Transforme l'information de chaque position.</td></tr>
+  <tr><td>4 blocs Transformer</td><td>Répètent l'attention et le feed-forward, avec normalisation et connexions résiduelles.</td></tr>
+  <tr><td>Couche de sortie</td><td>Donne un score à chacun des 4 000 tokens pour la suite du texte.</td></tr>
+</table>
+<p>Le modèle compte 1 321 728 paramètres.</p>
+
+<h2>Étape 5 : l'entraînement (<code>train.py</code>)</h2>
+<ol>
+  <li>Les paramètres sont initialisés au hasard.</li>
+  <li>On prend un lot de 32 séquences : la moitié de Wikipédia, la moitié d'exemples.</li>
+  <li>Le modèle prédit à chaque position le token suivant.</li>
+  <li>La Cross-Entropy mesure l'erreur.</li>
+  <li>L'optimiseur AdamW corrige les paramètres.</li>
+  <li>On recommence 4 000 fois (environ 37 minutes sur CPU), puis le modèle est sauvegardé dans <code>out/model.pt</code>.</li>
+</ol>
+<img src="out/loss.png" alt="Courbes de perte">
+<p>La perte sur les exemples de validation passe de 8,30 à 0,55, et sur le texte de validation de 8,32 à 4,16.</p>
+
+<h2>Étape 6 : comment le chatbot répond (<code>generate.py</code>)</h2>
+<p><b>Mode « Symptômes → maladie ».</b></p>
+<ol>
+  <li>La saisie est placée dans le modèle de phrase <code>Symptômes : … . Maladie :</code></li>
+  <li>Pour chacune des 35 maladies, le modèle calcule la probabilité que son nom vienne ensuite.</li>
+  <li>Les trois meilleures sont affichées avec un score relatif à ces 35 maladies.</li>
+</ol>
+<p><b>Mode « Compléter un mot ».</b> Le programme cherche dans le corpus les mots qui commencent par les lettres saisies, puis les classe selon le modèle et leur fréquence. Exemple : <code>diab</code> donne d'abord « diabète ».</p>
+<p><b>Mode « Texte libre ».</b> Le modèle choisit un token parmi les 40 plus probables, l'ajoute au texte et recommence. La température règle la part de hasard.</p>
+
+<h2>Étape 7 : l'interface (<code>app.py</code>)</h2>
+<p>L'interface Streamlit permet de choisir le mode, de saisir un prompt, de lire la réponse et de consulter l'historique.</p>
+<pre>.venv\Scripts\python.exe -m streamlit run app.py</pre>
+
+<h2>Résultats et limites</h2>
+<table>
+  <tr><th>Saisie</th><th>Réponse</th><th>Appréciation</th></tr>
+  <tr><td>fièvre élevée, toux sèche, courbatures</td><td>grippe</td><td>correct</td></tr>
+  <tr><td>soif excessive, envie fréquente d'uriner, vision floue</td><td>diabète</td><td>correct</td></tr>
+  <tr><td>brûlure en urinant, urines troubles</td><td>infection urinaire</td><td>correct</td></tr>
+  <tr><td>mon genou me fait mal quand je marche</td><td>rougeole</td><td>faux (attendu : arthrose)</td></tr>
+</table>
+<ul>
+  <li>La maladie attendue est trouvée pour 100 % des 130 combinaisons de validation. Ce score <b>ne mesure pas une compétence médicale</b> : les symptômes viennent des mêmes listes que l'entraînement.</li>
+  <li>Le langage courant met le modèle en difficulté, et il propose une maladie même pour une phrase sans rapport.</li>
+  <li>Le texte libre est souvent faux ou incohérent.</li>
+  <li>Le modèle ne comprend que le français.</li>
+  <li>La liste des symptômes n'a pas été validée par un médecin.</li>
+</ul>
+
+</body>
+</html>

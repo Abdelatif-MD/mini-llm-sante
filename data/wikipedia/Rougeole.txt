@@ -1,0 +1,323 @@
+La rougeole (également appelée anciennement première maladie) est une infection virale éruptive aiguë par morbillivirus. Elle atteint essentiellement les enfants à partir de l’âge de 5-6 mois et les jeunes adultes. Outre l’éruption cutanée, elle se manifeste le plus souvent comme une infection des voies respiratoires hautes, parfois accompagnée de troubles neurologiques et digestifs.
+Dans des situations dégradées (statut socio-économique et nutritionnel de l’enfant), la rougeole peut donner des complications graves, principalement neurologiques, voire mortelles. Au début du XXe siècle, en Europe, la rougeole était l’une des premières causes de mortalité du petit enfant.
+La rougeole est l’une des maladies les plus contagieuses : dans une population non immunisée, un seul cas de rougeole peut entraîner, en moyenne, 12 à 18 nouveaux cas secondaires.
+La vaccination contre la rougeole a pour objectif d’éviter les complications graves, de prévenir un affaiblissement immunitaire lié à la maladie et à protéger indirectement les populations vulnérables où la vaccination est contre-indiquée. C’est une maladie qui peut être éliminée, car le seul réservoir du virus est l’être humain.
+Du fait de la forte contagiosité, une couverture vaccinale élevée à deux doses (90 à 95 % d’une population au niveau national) est nécessaire pour prévenir une épidémie. Cette couverture doit être homogène et ne pas comporter des poches de sous-vaccinés. Selon l’OMS, au troisième niveau administratif (équivalent à département en France), il ne devrait pas y avoir de couverture vaccinale inférieure à 80 %.
+Depuis le début du XXIe siècle, surtout depuis 2017, il existe une recrudescence mondiale de la rougeole, aggravée par la pandémie de Covid-19 qui a perturbé les programmes de vaccination. Ces épidémies récentes, notamment en Europe et en Amérique du nord, s’expliquent principalement par une couverture vaccinale insuffisante, une opposition croissante à la vaccination et la circulation internationale de personnes non ou insuffisamment vaccinées.
+
+
+== Histoire ==
+
+
+=== Origines ===
+Pour persister durablement (assurer une chaîne continue de transmission), une maladie infectieuse a besoin d'une population humaine minimum. Dans le cas de la rougeole, on estime qu'il faut au moins une population vierge (non immunisée) de 250 000 à 500 000 individus ayant des interactions fréquentes, typiquement des habitants d'un territoire relativement restreint. Une telle densité humaine n'a été atteinte qu'autour de 2 500 ans avant J.-C., par les premières civilisations urbaines de Mésopotamie.
+Il est aujourd'hui admis, par des études phylogénétiques, que le virus de la rougeole correspond à l’adaptation à l’espèce humaine du virus de la peste bovine, officiellement éradiquée de la planète en 2011. La datation de cette divergence est discutée : vers le XIe siècle apr. J.-C., ou dès le VIe siècle av. J.-C. selon une étude récente.
+Dans les textes médicaux de l'Antiquité gréco-romaine, comme ceux de l'Antiquité chinoise, on ne retrouve pas de mention précise d'une maladie évoquant la rougeole. La maladie est considérée comme absente du bassin méditerranéen dans l'Antiquité.
+
+La première description de la rougeole est attribuée à Rhazès, médecin persan du Xe siècle, dans son fameux traité, daté de 910, où il la distingue de la variole. Avicenne précise ces différences vers l'an 1000, en distinguant aussi une « rougeole atténuée », qui sera interprétée plus tard comme étant en fait une rubéole.
+Au Moyen Âge, la rougeole est désignée sous le terme latin de « morbilli », diminutif de « morbus », ou « petite maladie ». Ce terme recouvre des aspects similaires de plusieurs maladies éruptives de façon plus ou moins confuse (variole, lèpre, scarlatine…). Il reste employé dans le français médical moderne « morbilliforme » (qui ressemble à l'éruption de la rougeole).
+Les épidémies de rougeole suivent les épidémies de variole chez les Amérindiens lors des conquêtes espagnoles (chute de l'Empire aztèque ; conquête espagnole de l'Empire inca en 1530 et 1531).
+
+
+=== Temps modernes ===
+Les premières descriptions modernes d'épidémies de rougeole (1670, 1674) sont celles de l'anglais Thomas Sydenham, qui les rassemble dans On the Measles, de ses œuvres complètes publiées en 1692. Il officialise le terme « measles » venant de l'anglais médiéval « mesles » du latin « misella », diminutif de « miser » (misère).
+En 1758, le médecin écossais Francis Home démontre le caractère contagieux de la maladie, et tente d'obtenir une prévention en appliquant un principe analogue à la variolisation en utilisant du sang de rougeoleux.
+Au XIXe siècle, de grandes épidémies de rougeole chez les autochtones sont décrites lors de l'occupation de régions insulaires : les Iles Féroé (1846), Hawaï (1848), les îles Fidji (1876), les îles Samoa (1911), ainsi que le sud du Groenland en 1951. Ces populations insulaires ou isolées étaient non immunisées par absence de rougeole (population vierge ou « naïve »). La rougeole frappe alors plus de 9 personnes sur 10 avec une forte mortalité pouvant aller jusqu'à 20 à 25 % de la population : Hawaï en 1848, les Fidji en 1876.
+En Europe des épidémies sévirent en 1840, 1860 et 1880.
+La description clinique, précise et complète, de la rougeole, avec ses différentes complications, est achevée au tournant du XXe siècle. En 1896, Henry Koplik décrit le signe de Koplik, signe précoce caractéristique de la rougeole.
+La nature virale de la maladie est démontrée en 1911 par John F. Anderson et Joseph Goldberger. La culture cellulaire du virus est réalisée à partir de 1938. Le virus est isolé en 1954 par John Enders, qui en obtient une souche atténuée en 1958.
+Le premier vaccin vivant atténué contre la rougeole est homologué aux États-Unis en 1963, et en 1974, l'OMS introduit la vaccination contre la rougeole dans son programme élargi de vaccination.
+
+
+== Virus de la rougeole ==
+
+Le virus de la rougeole est un morbillivirus de la famille des Paramyxoviridae. Il appartient à la même famille que le virus des oreillons. C’est un virus strictement humain, dont l'unique réservoir naturel est l'homme (la personne atteinte de l'infection, même asymptomatique). Il peut aussi infecter le singe, mais dans des conditions de laboratoire.
+C'est un virus à ARN monocaténaire anti-messager non segmenté, enveloppé, avec une capside hélicoïdale. Sa taille varie entre 120 et 250 nm.
+Ce virus est rapidement inactivé par la chaleur (30 minutes à 56 °C) ou les ultraviolets. Il est en outre sensible à de nombreux désinfectants (alcool à 70 % par exemple).
+En 2017, on lui connait 24 génotypes différents, identifiés par séquençage de l'ARN. Cela permet de distinguer l'origine géographique d'une souche virale, de suivre sa transmission, sa diffusion et son élimination, lors des études épidémiologiques.
+Sa structure antigénique est particulièrement stable, et ne comporte qu'un seul type, ce qui facilite l'efficacité vaccinale.
+
+
+== Transmission et contagiosité ==
+Le virus de la rougeole se transmet directement par voie aérienne en bioaérosol (gouttelettes de salive en suspension dans l'air). Il se propage également par contact direct avec les sécrétions du nez ou de la gorge de personnes infectées. Le virus ainsi éjecté reste dangereux au moins trente minutes et jusqu'à près de deux heures, en milieu aérien fermé (comme celui d'un cabinet médical), ou sur les objets et les surfaces.
+La période de propagation du virus commence deux à six jours avant l'apparition de l'éruption cutanée. L'installation du virus dans l'organisme se fait au cours de la période d'incubation. Le virus est présent dans les sécrétions respiratoires dès la fin de l'incubation, jusqu'au cinquième jour après l'éruption. Le risque de transmission diminue à partir du deuxième jour suivant l'apparition de l'éruption.
+On sait depuis le XIXe siècle que cette maladie est « hautement contagieuse ». La période de contagiosité débute cinq jours avant et dure jusqu'à cinq jours après l'éruption. Le taux de reproduction de la rougeole (calcul du nombre moyen d'individus qu'une personne infectée peut contaminer tant qu'elle sera contagieuse) dans une population non immunisée est estimé entre 12 et 18, ce qui en fait l'une des plus contagieuses.
+
+
+== Signes cliniques et évolution ==
+La rougeole se caractérise par quatre phases : incubation silencieuse, invasion avec catarrhe fébrile, éruption dite morbilliforme, suivie d'une desquamation avec état de fatigue persistant.
+La maladie est apparente dans 90 % des cas. Les formes asymptomatiques (sans symptômes) et les réinfections sont rares. La première phase correspond à une période d'incubation silencieuse d'une durée moyenne d'un peu plus de douze jours (dix à quatorze jours).
+
+
+=== Forme commune et habituelle ===
+
+
+==== Phase d'invasion ====
+
+C'est la seconde phase qui dure de deux à quatre jours. L'enfant est atteint d'une fièvre rapidement progressive, jusqu'à 39,5 - 40 °C, avec malaise général et maux de tête.
+Il présente un catarrhe (inflammation avec écoulements) oculorespiratoire : conjonctivite et yeux larmoyants, rhinite et écoulement nasal, toux… L'enfant est très irritable, présentant un faciès « grognon ». Ce catarrhe diffus des muqueuses doit être présent à ce stade pour évoquer un diagnostic de rougeole.
+L'atteinte des muqueuses digestives est fréquente avec diarrhées, douleurs abdominales et vomissements. Des signes neurologiques sont possibles (convulsions, syndrome méningé).
+Pendant l'invasion, le sujet est contagieux. Le signe de Koplik apparaît vers la 36e heure après le début du catarrhe et jusqu'à la phase éruptive, de façon inconstante (70% des cas). Il est fugace, souvent présent moins de 24 h. Il consiste en l'apparition sur la muqueuse buccale, à la hauteur des prémolaires inférieures, de petites taches rouges irrégulières avec un petit point central blanc.
+Cet énanthème, décrit par Henry Koplik en 1896, est pathognomonique de la maladie, lorsqu'il est présent.
+
+
+==== Phase éruptive ====
+L'éruption de la rougeole est caractéristique. Elle se fait en une seule poussée. Elle débute au niveau de la tête, derrière les oreilles, autour de la bouche, puis s'étend à toute la face. Son extension est descendante en trois à quatre jours : elle atteint le cou, les épaules, et la partie supérieure du thorax. Au 3e jour, le tronc et les membres supérieurs sont atteints. L'éruption s'étend à l'abdomen puis aux membres inférieurs à partir du 4e jour. Une atteinte de la paume des mains et de la plante des pieds est présente dans 20 à 50 % des cas.
+
+Il s'agit d'un exanthème consistant en l'apparition progressive de petites plaques (rouges sur les peaux blanches) plus ou moins en relief, de quelques millimètres de diamètre, dites maculopapules (faites de macules et de papules), sans ou avec peu de démangeaisons et s'effaçant à la pression.
+Ces petites plaques rouges confluent en larges plages arrondies, avec des contours irréguliers, mais en laissant toujours entre elles des intervalles de peau saine.
+Sur peau noire, l'éruption donne un aspect de peau granitée et œdémateuse.
+La fièvre, d'abord élevée, diminue progressivement jusqu'au troisième ou quatrième jour de l'éruption (retour à la normale).
+
+
+==== Phase de desquamation ====
+Durant la quatrième et dernière phase, l'éruption cutanée laisse, avant de s'effacer, une coloration brune tirant sur le cuivre. Elle peut faire place, de façon inconstante, à une desquamation fine visible quelques jours. La fièvre a disparu, mais la convalescence dure encore une dizaine de jours durant lesquels l'enfant, souvent fatigué, peut tousser.
+
+
+=== Autres formes ===
+L'enfant d'une femme enceinte atteinte par la rougeole pendant la grossesse peut présenter une rougeole dite congénitale si l'éruption est présente dès la naissance ou postnatale si elle survient dans les 10 premiers jours de vie. La prévention de la rougeole du nouveau-né repose sur l'administration d'immunoglobulines polyvalentes dans les 6 jours après une exposition de la femme enceinte non immunisée contre la maladie à un cas de rougeole.
+Des rougeoles atténuées et atypiques peuvent se voir chez des sujets vaccinés (ou des nourrissons possédant encore des anticorps maternels à faibles taux), avec catarrhe discret et exanthème peu net. L'éruption débute aux extrémités et épargne la tête.
+Les formes de l'adolescent et de l'adulte sont plus graves que celles de l'enfant, à cause de la plus grande fréquence des complications pulmonaires et hépatiques.
+Les formes malignes sont exceptionnelles en France. D'évolution fatale, elles se manifestent par une insuffisance respiratoire aiguë, des complications neurologiques graves, et des troubles de la coagulation.
+
+
+== Diagnostic ==
+
+
+=== Diagnostic positif ===
+Il est essentiellement clinique. Il se base sur la notion de contage (cas déjà connus dans l'entourage), l'absence ou l'insuffisance de vaccination, la présence du catarrhe et du signe de Koplik, et les caractères de l'exanthème (débutant au niveau de la tête, et descendant en une seule poussée).
+Dans les cas douteux, la sérologie peut confirmer le diagnostic par la présence d'anticorps de type IgM spécifiques qui apparaissent lors de l'éruption. Une sérologie négative dans les trois premiers jours de l'éruption ne permet pas d'éliminer le diagnostic. Ces IgM spécifiques peuvent être retrouvés dans la salive entre la première et la sixième semaine qui suit le début de la maladie.
+La présence d'immunoglobuline G spécifique aide au diagnostic lorsque 2 prélèvements espacés de 10 jours (entre la phase aiguë et la convalescence) montrent une ascension significative (multiplication par quatre), sinon leur simple présence indique seulement que la personne a déjà été au contact du virus morbilleux (soit par infection ancienne, soit par vaccination).
+Les techniques de PCR peuvent confirmer le diagnostic par prélèvement des sécrétions oculorespiratoires, du sang et de la salive, jusqu'au 5e jour après le début de l'éruption. L'isolement du virus est possible, ainsi que sa caractérisation génétique, permettant une identification de la souche responsable dans un but épidémiologique.
+
+
+=== Diagnostic différentiel ===
+C'est d'abord celui des exanthèmes morbilliformes : la rougeole doit être distinguée de la rubéole, le mégalérythème épidémique, la mononucléose infectieuse, infections à entérovirus, à adénovirus… Puis celui d'autres érythèmes : roséole infantile, scarlatine, Kawasaki, ou encore d'une éruption d'origine médicamenteuse.
+
+
+== Complications ==
+Les complications de la rougeole peuvent être de quatre ordres : respiratoire, neurologique, digestif et oculaire.
+Dans les pays développés, chez l'enfant, les complications les plus fréquentes sont l'otite moyenne aiguë (7-9 % des cas), la diarrhée 8 %, et la pneumonie 1 à 6 %.
+
+
+=== Surinfections bactériennes ===
+Elles sont causées surtout par des streptocoques (Streptococcus pneumoniae et S. pyogenes), staphylocoque doré, et Haemophilus influenzae. Elles se manifestent au niveau ORL et pulmonaires, et peuvent être à l'origine de détresse respiratoires. Historiquement, avant l'ère des antibiotiques, elles étaient la première cause de mortalité de la rougeole. Elles restent toujours responsables de près de la moitié des décès par pneumonies au cours de la rougeole.
+
+
+=== Complications neurologiques ===
+La plus fréquente est l'encéphalomyélite aiguë disséminée qui survient trois à dix jours après l’éruption, dans un cas pour mille. Elle n'est pas due à une multiplication du virus dans le cerveau, mais elle s'explique probablement par un mécanisme auto-immun. Son taux de mortalité est de 10 %.
+L'encéphalite à inclusion survient chez les patients immunodéprimés, deux à six mois après l'infection.
+La panencéphalite sclérosante subaiguë survient en moyenne huit ans (neuf mois à quinze ans) après l'infection aiguë, dans un cas pour 10 000 à 25 000 enfants ou 100 000. Elle se caractérise par une dégradation progressive des fonctions supérieures et motrices aboutissant au décès.
+
+
+=== Autres complications ===
+La pneumonie dite interstitielle à cellules géantes (par fusion des cellules infectées) se voit chez les enfants ayant une immunodéficience.
+Les kérato-conjonctivites sont fréquentes et peuvent se compliquer de cécité, plus particulièrement dans les pays en voie de développement, en cas de déficit en vitamine A, avec près de 15 000 à 60 000 cas de cécités annuels dans le monde. S'en rapprochent l'otite moyenne aiguë et les cas de surdité.
+L'hépatite de la rougeole se voit surtout chez l'adulte.
+Les formes les plus sévères de la rougeole apparaissent chez le jeune enfant souffrant de malnutrition, surtout avec déficit immunitaire ou en vitamine A. D'autre part, la rougeole conduit fréquemment à la malnutrition par ses manifestations digestives (diarrhées, vomissements…). Dans les pays en développement, la mortalité de la rougeole est de l'ordre de 1 à 15 % (selon la malnutrition et l'accès aux soins).
+Dans de rares cas, la rougeole peut provoquer des thrombopénies, entrainer des dysphagie voire une surdité. Chez l'adulte, la rougeole peut aussi être à l'origine d'hépatites cytolytiques.
+
+
+=== Rougeole et immunité ===
+Certaines études scientifiques montrent une association entre risque d'atopie plus faible et rougeole dans l'enfance, ce qui suggère que l'infection pourrait avoir un effet protecteur contre les allergies. D'autres études ne retrouvent pas d'effet protecteur de la rougeole dans l'enfance contre le risque d'atopie, voire trouvent un effet protecteur de la vaccination. Le lien de causalité n'est pas établi et les différences observées entre les études pourraient être liées à d'autres facteurs.
+Selon une étude épidémiologique de 2015, le virus de la rougeole réinitialise le système immunitaire en « effaçant » toutes les immunités acquises par l'organisme au préalable. Il affaiblirait donc de façon importante le système immunitaire de l'enfant qui, durant environ 2 ans, redevient plus vulnérable à d'autres infections contre lesquelles il était protégé avant la crise de rougeole, c'est pourquoi la vaccination contre la rougeole pourrait améliorer aussi la résistance de l'enfant à plusieurs autres maladies.
+Le virus de la rougeole peut tuer les cellules qui fabriquent des anticorps et affaiblir le système immunitaire pendant plusieurs années selon de nouveaux travaux de 2019.
+
+
+== Traitement de la rougeole ==
+
+
+=== Traitement ===
+Un patient atteint de rougeole doit être isolé, en raison de la forte contagiosité.
+Le traitement de la rougeole est uniquement symptomatique : en 2021, aucun traitement antiviral n'a prouvé son efficacité contre les formes sévères ou non de rougeole.
+Le plus souvent, on donnera au patient de quoi soulager les différents symptômes, comme la toux, les démangeaisons ou la fièvre… avec, selon les cas, un soutien nutritionnel et une réhydratation. En cas de surinfection bactérienne (comme lors d'une pneumonie), un antibiotique adapté est alors donné.
+L'OMS préconise l'administration d'au moins deux doses de vitamine A orale, à 24 h d'intervalle chez tout enfant atteint de rougeole, afin de prévenir les complications oculaires (cécité) et réduire la mortalité. Aux États-Unis, l'Académie américaine de pédiatrie recommande la vitamine A chez tout enfant hospitalisé pour rougeole grave.
+
+
+=== Prévention ===
+En France, la rougeole est une maladie à déclaration obligatoire depuis 2005. L'éviction scolaire est préconisée jusqu'à 5 jours après le début de l'éruption.
+
+
+==== Vaccination ====
+
+Les vaccins utilisés contre la rougeole sont des vaccins vivants à virus atténué dont la virulence est diminuée par l'apparition de mutations inactivant les gènes de virulence.
+Avant 1963, le monde était parcouru de vagues épidémiques de rougeole tuant environ 2,6 millions de personnes par an, en moyenne. La découverte d'un vaccin, en 1963, permet désormais d'éviter cette maladie, et d'espérer l'éradiquer un jour (l'OMS estime que c'est possible). Selon une estimation rapportée par l'OMS, la diffusion à grande échelle du vaccin a permis d'éviter 20,4 millions de décès entre 2000 et 2016.
+Sur le plan de la prévention, la vaccination contre la rougeole est obligatoire en France, chez les enfants depuis le 1er janvier 2018 : une première dose du vaccin contre la rougeole à l'âge de 12 mois (ou 9 mois en cas de vie en collectivité). Le vaccin obligatoire, appelé « ROR », protège également contre deux autres maladies, la rubéole et les oreillons (c’est ce qu’on appelle un vaccin trivalent). Une deuxième dose de ce vaccin doit être faite en France entre 13 mois et 24 mois (ou entre 12 et 15 mois en cas de vie en collectivité). Cette deuxième dose n'est pas un rappel, l'immunité obtenue après une première dose étant de longue durée. Elle constitue un rattrapage pour les enfants n'ayant pas séroconverti contre la rougeole, la rubéole ou les oreillons après la première injection. En effet, une vaccination à une seule dose entraîne une immunité chez 90 à 95 % des personnes, tandis que deux doses permettent d'obtenir une immunité chez plus de 98 % des personnes vaccinées.
+La durée d'immunité est largement supérieure à plusieurs décennies, et probablement au-delà, le calcul étant fondé sur la mesure de la persistance des immunoglobulines spécifiques.
+Le vaccin est en règle générale bien toléré, avec moins de 5 % de fièvre et quelques cas de rashs cutanés. Il peut exister des cas rares de diminution transitoire du nombre de plaquettes sanguines.
+
+
+==== Prévention post-exposition ====
+L'administration d'une dose de vaccin, dans les 72 heures qui suivent un contact avec un cas, peut éviter la survenue de la maladie. Elle reste préconisée même si ce délai est dépassé (efficacité d'autant plus réduite, mais toujours utile). Cela concerne les personnes potentiellement réceptives (pas encore, non ou mal vaccinées) comme les enfants âgés de 6 à 11 mois, personne née après 1980 et non à jour, professionnel de santé ou de l'enfance non vacciné deux doses ou sans antécédent de rougeole.
+Pour les sujets présentant des contre-indications, ou ne pouvant être vaccinés, la prévention se fait par immunoglobulines humaines (principalement IgG) dans les 6 jours après un contact. C'est le cas pour les nourrissons âgés de moins de 6 mois nés de mère non immune, ceux de 6 à 11 mois non encore vaccinés ainsi que les personnes à risque de rougeole grave (femme enceinte, immunodéprimés).
+
+
+== Épidémiologie ==
+
+
+=== Modalités ===
+Le nouveau-né est relativement protégé du fait de la transmission des anticorps maternels, lesquels déclinent en quelques mois, ces derniers étant à des niveaux plus élevés si la mère a attrapé naturellement la rougeole plutôt que si elle a été vaccinée. Cette protection maternelle peut donc varier selon les pays et les contextes et elle est importante à évaluer pour déterminer l'âge de la première vaccination contre la rougeole.
+L'âge moyen auquel on contracte la rougeole dépend de l'immunité de la population, du taux de natalité, et de facteurs biologiques et environnementaux. Dans les pays en développement où le taux de couverture vaccinale est faible et chez les enfants des pays industrialisés d'avant la vaccination, la majorité des rougeoles surviennent chez le petit enfant, souvent avant l'âge de 2 ans.
+La maladie est d'autant plus grave avant l'âge de 3 ans, avec un risque de complication plus élevé chez les jeunes adultes. La gravité de la rougeole est aussi liée au milieu social, d'autant plus grave en milieu précaire : promiscuité, malnutrition en particulier la carence en vitamine A, immunodéficiences comme celle du SIDA.
+Lorsque la couverture vaccinale augmente, l'âge moyen se déplace vers les adolescents et jeunes adultes, en raison de la moindre circulation du virus et de leur l'absence ou insuffisance d'immunisation (par défaut de vaccination ou de contact avec le virus durant leur enfance).
+Si la couverture vaccinale progresse en restant insuffisante, on observe une période de déclin, dite «de lune de miel» où la maladie parait en voie d'élimination (faible circulation du virus), mais une population vulnérable (tranches d'âge non ou pas assez vaccinées) s'accumule jusqu'à entraîner un rebond épidémique.
+La forte contagiosité de la rougeole, alors même que l'efficacité vaccinale d'une dose est de 95 %, explique la nécessite d'une couverture vaccinale très élevée (plus de 95 % avec deux doses) pour interrompre la chaîne de transmission dans une zone géographique donnée.
+Ce seuil de protection collective pour la rougeole varie selon les contextes, entre 89 et 94 % de personnes vaccinées, par exemple 92-95 % pour les États-Unis. Cette couverture vaccinale (moyenne au niveau national) ne doit pas comporter de lacunes, elle doit être au moins de 80 % au niveau de chaque district (troisième niveau d'administration selon l'OMS, soit l'équivalent du niveau départemental en France). Faute de quoi, le virus continue de circuler dans les communautés non ou insuffisamment vaccinées.
+
+
+=== Période prévaccinale ===
+Dans les pays tempérés, à l'ère prévaccinale, les épidémies étaient saisonnières, plus fréquentes en hiver et au printemps ; dans les pays tropicaux, les cas de rougeole surviennent le plus souvent en saison sèche.
+
+Au début du XXe siècle, en France, la rougeole était la première cause de mortalité infantile par infection, plus que la diphtérie, la scarlatine et la coqueluche réunies. Les victimes sont surtout les très jeunes enfants de moins de trois ans.
+À la veille de l'introduction du vaccin, les épidémies de rougeole en France survenaient tous les trois ans environ, touchant de 300 000 à 500 000 sujets par an, soit de façon quasi-inéluctable pour tous les enfants, la mortalité annuelle par rougeole ayant déjà chuté jusqu'à 15-30 cas par an vers 1980.
+Cette baisse de la mortalité (et non de la morbidité, nombre de malades) dans les pays développés est attribuée à de meilleures conditions de vie (nutrition, habitat, diminution de la promiscuité, moins d'enfants par famille) et à l'arrivée des antibiotiques et autres progrès médicaux (traitement des surinfections pulmonaires).
+Dans les pays en développement, au début des années 1960, la rougeole reste toujours la première cause mondiale de mortalité par infection (135 millions de cas annuels entraînant 7-8 millions de décès).
+En 1974, l'OMS met en place son programme élargi de vaccination en introduisant la vaccination contre la rougeole.
+
+
+=== Impact de la vaccination (1980-2000) ===
+Perçue comme une maladie bénigne chez un sujet en bonne santé dans les pays développés, la rougeole est en fait une maladie très grave chez les enfants sous-alimentés ou vivant dans de mauvaises conditions d'hygiène : en 1980, 2 600 000 personnes dans le monde sont mortes de cette maladie.
+
+
+==== Pays en développement ====
+En 1988, l'OMS estime que le programme de vaccination a permis d'éviter, pour l'année 1987, 700 000 décès par rougeole dans les pays en développement. En 1997, en Afrique, le nombre de cas et de décès baisse de 40 % (1990-1997).
+Il reste cependant encore de très nombreux cas de rougeole, d'une part chez les enfants de moins de neuf mois, d'autre part en raison d'une couverture vaccinale non optimale, et de l'absence d'immunité acquise après une seule dose dans 5 % des cas. L'Afrique reste la région où l'incidence de la rougeole est la plus élevée (47,5 cas pour cent mille habitants et par an) et la couverture vaccinale la plus faible (57 % des enfants de moins de cinq ans non vaccinés contre la rougeole).
+En 2026, après des défaillances en matière de planification vaccinal ayant entraîné une pénurie de vaccins au Bangladesh et un retard considérable en matière de couverture vaccinale, une épidémie de rougeole fait près de 1 000 morts dans le pays.
+
+
+==== Pays développés ====
+La Finlande est le premier pays à avoir éliminé la rougeole en 1993 (confirmé en 1996), avec une vaccination à deux doses dès 1982 et une couverture vaccinale de 96 % depuis 1991. La comparaison des résultats avec les pays n'ayant établi qu'une vaccination à une seule dose (soit à l'âge de 2 ans, ou vers 5-6 ans, ou vers 11 ans selon les pays) conduit à introduire une deuxième dose dans ces pays.
+
+
+===== États-Unis =====
+Aux États-Unis et dans plusieurs pays d'Amérique latine la vaccination est obligatoire avant d'aller à l'école, avec dans certains États des États-Unis, des possibilités d'exemption pour raisons religieuses ou philosophiques. La vaccination contre la rougeole se généralise à partir de 1978. Le nombre global de cas diminue de 90 % mais des épidémies persistent en raison des enfants d'âge préscolaire non vaccinés et des échecs de la vaccination (5 % des vaccinés monodose).
+En 1989-1991, une résurgence de rougeole se produit : les États-Unis notifient 55 000 cas et 123 décès. Ils adoptent alors une stratégie à deux doses, en ciblant aussi les enfants d'âge préscolaire (une dose à l'âge de 2 ans, une seconde vers 5-6 ans). En 1994, ils notifient 958 cas de rougeole et la transmission autochtone du virus est interrompue dans les années qui suivent. 
+
+
+===== France =====
+En France, la vaccination contre la rougeole entre au calendrier vaccinal en 1983, et est obligatoire depuis 2018. Une première dose de vaccin est recommandée à l'âge d'un an ; la vaccination doit être complète avant dix-huit mois. La couverture vaccinale augmente régulièrement, et l'on observe une réduction des cas de rougeole à partir de 1987, de près de 400 000 cas à 44 000 cas en 1993. Cependant la couverture vaccinale stagne à 80 % dans les années 1990, avec des disparités départementales, et le virus continue de circuler.
+Avec l'augmentation de la couverture vaccinale, on observe un déplacement vers un âge plus avancé, la rougeole survenant relativement plus souvent chez les adolescents et les adultes jeunes. Ces changements ont conduit à des modifications de la stratégie vaccinale, dont le passage à deux doses.
+Des travaux de modélisation ont montré qu'un niveau sub-optimal de couverture vaccinale contre la rougeole était propice à la future survenue de bouffées épidémiques, en confirmant la nécessité d'une stratégie de vaccinations à deux doses, en visant une couverture vaccinale d'au moins 95 %. Une deuxième dose du vaccin triple (rougeole-oreillons-rubéole) a donc été introduite en France en 1996, remboursé par la sécurité sociale à 100 % en 1999.
+En 2000, par rapport à la fin des années 1980, le nombre des cas et des décès par rougeole en France a été réduit de plus de 90 % : de l'ordre de 200 000 à 10 000 cas, et de 30 décès à moins de 3.
+
+
+=== Épidémiologie au XXIe siècle ===
+
+
+==== Dans le monde ====
+
+
+===== Nombre de cas =====
+En 2012, l'OMS se donne pour objectif d’éliminer la rougeole dans quatre des six régions de l’OMS d’ici 2015 et dans cinq régions d’ici 2020. L’élimination de la rougeole dans une zone géographique est définie comme l'interruption de la transmission pendant au moins douze mois. Elle est considérée comme confirmée si cette interruption se maintient au moins trente-six mois.
+Sur la période 2000-2018, l’incidence mondiale annuelle de la rougeole a diminué de 66 %, de 145 à 49 cas par million d'habitants. En 2018, le nombre de décès a été estimé à 142 300, soit une baisse de 73 % par rapport à l'année 2000. Pour cette période, et selon l'OMS, la vaccination contre la rougeole a permis d’éviter 23,2 millions de décès dans le monde.
+Cependant, par rapport à 2016, le nombre de cas de rougeole dans le monde a augmenté de 167 %. Et selon les régions, de 246 % en Afrique, de 732 % aux Amériques, de 931 % en Méditerranée orientale, de 1791 % en Europe, et de 26 % en Asie du Sud-Est, mais il a diminué de 49 % dans la Région du Pacifique occidental, principalement en raison de la diminution du nombre de cas en Chine. Ces taux enregistrés en 2018 sont les plus élevés depuis 2011.
+
+
+===== Couverture vaccinale =====
+En 2018, la couverture vaccinale mondiale estimée pour la première dose contre la rougeole est de 86 %, avec de grandes variations selon les régions. Sur la période 2016-2018, les chiffres restent relativement constants : région africaine (74-75 %), Méditerranée orientale (82-83 %), Asie du Sud-Est (88-89 %) ; de même sur la période 2008-2018 : Europe (93-95 %), Pacifique oriental (96-97 %). Dans la région des Amériques, la couverture vaccinale est de 92 % (2016), 88 % (2017) et 90 % (2018).
+En 2018, pour la deuxième dose, la couverture vaccinale mondiale n'atteint que 69 %. Dans les pays où la vaccination a fortement réduit l'incidence de la rougeole, l'incapacité à maintenir ou atteindre un fort taux de couverture vaccinale entraîne ou entraînera des résurgences de la maladie.
+En 2018, les six pays avec le plus grand nombre de nourrissons non vaccinés (zéro dose) sont le Nigéria (2,4 millions), l’Inde (2,3 millions), le Pakistan (1,4 million), l’Éthiopie (1,3 million), l’Indonésie (1,2 million) et les Philippines (0,7 million).
+Les causes de la résurgence mondiale de la rougeole en 2017-2018 sont multiples et diffèrent selon les pays :
+
+faiblesse des systèmes ou programmes de vaccination ; instabilité politique ;
+voyageurs internationaux non vaccinés (rougeole d'importation) : par exemple en Israël (venant d'Ukraine, des Philippines et du Royaume-Uni), et aux États-Unis (venant d'Israël et d'Ukraine) ;
+obstacles liés à l’accès limité ou au coût de la vaccination, les ruptures de stocks de vaccins ;
+manque de sensibilisation des familles à la nécessité de se faire vacciner, les hésitations et la désinformation concernant les vaccins.
+
+
+==== En Afrique ====
+Dans ces pays, la mortalité est très élevée, immédiate (1 décès sur 10 cas en zone rurale africaine) ou retardée (par aggravation secondaire de la malnutrition). Les infirmités sont nombreuses, les cécités (à la suite de kératites) s’ajoutant aux encéphalopathies.
+Entre 2000 et 2005, plus de 300 millions d'enfants âgés de neuf mois à quinze ans ont été vaccinés ou revaccinés. Les politiques de vaccination systématique de masse ont pu être améliorées grâce à la mise en place de système de stockage réfrigéré pour les vaccins et à la création d'un maillage de dispensaires. En Afrique tropicale et en Afrique équatoriale, il a été ainsi observé une diminution de près de trois quarts des décès passant de 506 000 à 126 000.
+En 2008, le contrôle de la rougeole s'est dégradé (raisons budgétaires, oppositions à la vaccination…) entrainant une augmentation des cas confirmés en 2009 et 2010.
+
+
+==== En Amérique ====
+En Amérique, des campagnes de vaccination ont permis d'interrompre la transmission de la maladie (cas à virus autochtone) au Canada en 1998, aux États-Unis en 2000 et sur tout le continent en 2002.
+Le 27 septembre 2016, l'élimination de la rougeole autochtone est déclarée comme confirmée aux Amériques par l'Organisation panaméricaine de la santé, par le maintien d'une incidence de la rougeole inférieure à cinq cas par million d'habitants. Mais depuis 2017, une transmission endémique (non importée) a repris aux Amériques, au Venezuela (en 2018) et au Brésil (2019).
+Aux États-Unis, après que le virus a été officiellement considéré disparu en 2000, on compte en moyenne 60 cas de rougeole par an jusqu'en 2012, suivis d'une résurgence avec un pic en 2014 de 667 cas, puis 188 cas en 2015, 86 cas en 2016, et 118 cas en 2017. Pour 2019, au 20 juin, on compte 1 077 cas liés à trois épidémies survenues fin 2018 dans des communautés sous-vaccinées (ville de New-York et État de Washington), en rapport avec des cas importés par des voyageurs infectés provenant d'Israël, d'Ukraine et des Philippines. Ces épidémies touchent plus particulièrement des communautés religieuses non vaccinées, comme les Amish de l'Ohio en 2014.
+En 2025, les États-Unis ont enregistré le plus grand nombre de cas de rougeole (depuis l'élimination officielle du virus en 2000), une situation jugée alarmante par les académies nationales, dont les présidents (Marcia McNutt, Tsu‑Jae Liu et Victor J. Dzau) expriment leur « inquiétude face aux souffrances et aux décès inutiles causés par l'épidémie de rougeole », en appelant à un « partage généralisé d'informations fondées sur des données probantes sur la sécurité et l'efficacité des vaccins », rappelant que le vaccin ROR est sûr et efficace. Ils demandant un renforcement de la communication et de la vaccination de routine pour prévenir la propagation de la maladie. Le Texas, plus vaccino-sceptique, est particulièrement touché en 2025.
+Au Canada, une épidémie de 94 cas est survenue en 2007 chez des sujets non vaccinés. En 2016, l'incidence de la rougeole au Canada était de 0,3 cas pour un million d'individus de la population, avec un total de onze cas déclarés.
+En mars 2025 au Canada, les cas de rougeole sont en forte augmentation en Ontario, avec 470 infections signalées depuis octobre 2024, entraînant 34 hospitalisations. Des éclosions sont également observées au Québec, où 40 cas ont été recensés, et en Alberta, avec 13 cas confirmés. Face à cette situation, l'Ontario publie désormais des rapports hebdomadaires, tandis que l'Alberta diffuse ses données quotidiennement. En novembre 2025, le Canada a perdu son statut de pays ayant éliminé la rougeole.
+En 2025, face au vaccino-scepticisme les États-Unis, sont victime d'une nouvelle épidémie. Au 21 août 2026 2 813 cas sont recensés.
+
+
+==== En Europe ====
+En 1998, l'Organisation mondiale de la santé a fixé pour objectif l'élimination de la rougeole en Europe pour 2010. La surveillance de l'évolution de l'incidence en Europe est faite par Euvac.net.
+Depuis 2005, un nouveau profil épidémiologique est apparu en Europe occidentale avec quelques pays ne parvenant pas à maintenir une couverture vaccinale suffisante, coïncidant avec un activisme anti vaccinal. Alors que d'autres pays ayant une couverture vaccinale très élevée ont déjà ou sont en passe d'éliminer la rougeole (pays scandinaves, Slovénie, Slovaquie, Hongrie).
+Euvac.net a comptabilisé plus de 12 000 cas de rougeoles en 2006-2007, près de 85 % d'entre eux concernant seulement cinq pays (Roumanie, Allemagne, Grande-Bretagne, Italie, Suisse).
+De 2006 à 2009, la Suisse a connu une longue épidémie de rougeole avec 4 410 cas, soit près du quart du total européen, liée à une couverture vaccinale insuffisante à deux doses de 76 %.
+Le nombre de cas européens s'est très sensiblement accru en 2010, culminant à plus de 30 000 cas en 2010, plus de la moitié des cas étant français.
+En 2017, 14 600 cas ont été notifiés par les pays de l'UE/EEE, soit le triple des cas reportés en 2016. La plupart des cas sont signalés en Roumanie (5 608), Italie (5 098), Grèce (967), Allemagne (929) et France (518). Depuis la fin de 2017, au 2 février 2018, la Grèce et la France rapportent une nette augmentation des cas.
+Les enfants en Roumanie sont sensiblement moins vaccinés.
+
+Depuis 2018, une transmission endémique (non importée) a repris en Europe : en Albanie, Grèce, Royaume-Uni et Tchéquie. Au Royaume-Uni, en 2025, la mort d'un enfant victime d'une forme grave de la maladie, rappelle la potentielle gravité de la maladie face à la désinformation.
+
+
+==== En France ====
+En France, l'incidence était encore de 18 000 cas en 1998, par insuffisance de la politique vaccinale (couverture vaccinale stagnant à moins de 85 %, deuxième dose introduite qu'en 1996). La surveillance de la maladie était effectuée par le réseau Sentinelles de l'INSERM de 1985 à 2005. Depuis 2005, la rougeole est redevenue une maladie à déclaration obligatoire.
+Après une période où l'incidence de la rougeole en France est devenue inférieure à 0,1 cas pour cent mille habitants (40 cas en 2006), une résurgence de rougeole survient à partir de 2008, favorisée par des communautés d'enfants et d'adolescents incomplètement ou non vaccinés, en raison de leurs convictions religieuses ou philosophiques comme notamment le mouvement traditionaliste catholique de la Fraternité Saint-Pie-X et le mouvement de l’Anthroposophie : ainsi, les groupes d'enfants non vaccinés ou mal vaccinés se transmettent la maladie.
+Selon les données de l'Institut de veille sanitaire, il y a eu 5 000 cas déclarés en 2010 (probablement davantage de cas non déclarés), parmi lesquels 1 500 ont abouti à une hospitalisation, 9 ont été compliqués d'encéphalite infectieuse et 273 ont été compliqués de pneumopathie. Deux décès sont survenus à la suite d'une complication de la rougeole au cours de l'année 2010, l'un par encéphalite, l'autre par pneumopathie. Les données montrent que les taux d’incidence en 2010 ont plus que triplé chez les moins de 1 an et ont augmenté de près de 5 fois chez les adultes de 20 ans et plus par rapport à 2009. La tendance semble encore s'aggraver au début de l'année 2011. Cette année-là, on y a notifié 15 000 cas, dont 651 pneumopathies graves, 16 cas d'atteintes neurologiques et 6 décès.
+L'épidémie de rougeole survenue en France de 2008 à 2012 compte 23 000 cas et 10 décès ; 80 % d'entre eux n'étaient pas vaccinés ; 15 % n’avaient reçu qu’une seule dose de vaccin ; 5 % étaient vaccinés mais « mauvais répondeurs », et n'ont pas pu bénéficier d'une immunité de groupe, du fait d'une trop faible couverture vaccinale dans leur milieu.
+En 2018, à la suite de plusieurs vagues épidémiques meurtrières parcourant le pays, la vaccination contre la rougeole — ROR — devient obligatoire pour les enfants français nés à partir du 1er janvier 2018.
+Au 11 juillet 2018, on observe depuis novembre 2017 une recrudescence de la rougeole avec 2 817 cas déclarés, notamment en Nouvelle-Aquitaine. L'incidence est la plus élevée chez les enfants de moins de 1 an avec 28 cas pour cent mille habitants. 22 % des cas ont été hospitalisés, 89 % des cas sont non ou mal vaccinés, et 3 décès par rougeole sont survenus depuis le début de l'année.
+
+
+== Histoire du vaccin contre la rougeole ==
+
+
+=== Inoculation ===
+L'idée de recourir à l’inoculation pour prévenir de la rougeole est apparue très tôt. Quand les procédés de variolisation eurent gagné en innocuité et en efficacité, le projet de cette transposition fut facilitée par le fait que la rougeole était alors considérée comme apparentée à la variole. La première tentative faite par Francis Home en 1758 fut publiée en 1759. L'expérience fut peu commentée et peu reprise. En 1841-1842, Von Katona reprend toutefois cette expérience sur une bien plus grande échelle avec des résultats annoncés comme bons. Cette tentative et d'autres plus réduites qui eurent lieu ensuite ne fut pas reprise faute de pouvoir limiter le développement de la maladie induite.
+
+
+=== Sérothérapie ===
+Dans la foulée des découvertes de Behring, l'attention se porta plus sur la sérothérapie. À la suite des travaux de Nicolle et Conseil en 1916, celle-ci s'effectue par injection de sérum de convalescents ou d'adultes complètement guéris d'une rougeole antérieure. La méthode semble conduire à une guérison rapide et à une forme très atténuée de la maladie pour 90 % des patients si le sérum est injecté très tôt (« dans les premiers jours du contact avec l'enfant infectant »). La principale difficulté était de disposer d'un stock suffisant de sérum (qui impliquait de faire des saignées à des patients en guérison, qui étaient souvent des enfants, les familles refusant qu'on prenne leur sang).
+Au Portugal, le Pr Salazar, s'appuyant sur l'idée déjà bien connue de l'immunité donnée au fœtus par le sang maternel via le placenta, a aussi suggéré que l'on utilise le sang placentaire, facile à recueillir dans les maternités, chez des accouchées en bonne santé uniquement (« sans traces de tuberculose évolutive et avec un Wassermann négatif » précisait-il). Les essais de la méthode dite « du Prof. Salazar de Sousa » ont été selon Jorge (1932) « couronnés de succès ».
+
+
+=== Premiers vaccins américains ===
+La vaccination proprement dite devient possible, lorsque le virus causal est isolé et cultivable, susceptible d'être produit en grande quantité sur culture cellulaire (travaux d'Enders en 1954 ayant permis le développement ultérieur d'un vaccin contre la polio).
+Un collaborateur d'Enders, Samuel Katz développe une souche de virus atténué dite Edmonston (du nom de l'enfant d'où le virus a été isolé). Ces virus sont cultivés et atténués par passages sur cellules d'embryons de poulets. Après un essai sur treize enfants handicapés en septembre 1958 puis sur 10 000 enfants — et quelques adultes — dans les trois années qui suivirent, ce vaccin, comportant la seule valence rougeoleuse, fut introduit pour la première fois aux États-Unis le 21 mars 1963 sous l’appellation Rubeovax par Merck.
+Parmi les enfants ayant reçu le Rubeovax, 30 à 40 % d'entre eux montraient des signes de fièvres élevés et d'éruptions cutanées après la vaccination. Ces effets secondaires pouvaient être atténués par l'administration concomitante de gammaglobulines.
+Deux vaccins à virus atténué ne nécessitant pas l'administration de gammaglobulines sont adoptés peu après : le vaccin Lirugen, du laboratoire Pitman, basé sur la souche Schwartz — élaboré à partir d'une souche Edmonston A, plus atténuée — est adopté le 2 février 1965 ; le vaccin Attenuvax du laboratoire Merck, basé sur la souche Moraten, à partir d'une souche Edmonston B très atténuée, est adopté le 26 novembre 1968. La vaccination se faisait en une seule injection.
+Aux États-Unis, près de 19 millions de doses de vaccins utilisant la souche Edmonston B atténuée ont été distribués de 1963 à 1975, et plus de 300 millions de doses (souche Moraten dérivée de l'Edmonston B) de 1968 à 2005.
+Concurremment à ces vaccins à virus vivants atténués, deux vaccins à virus inactivés (tués) furent mis sur le marché le 21 mars 1963 : le Pfizer-vax ou Measles-K de Pfizer et le Generic de Lilly. Ces vaccins ne conféraient qu'une immunité insuffisante de courte durée, et provoquant parfois des rougeoles atypiques nécessitant une hospitalisation. Ils furent retirés du marché en 1967, après avoir été injectés à 1,8 million d'enfants ou à deux ou trois fois moins ayant reçu 1,8 million de doses.
+Le 22 avril 1971, l'Attenuvax, combiné avec des virus atténués d'oreillons et de rubéole, donne le premier vaccin MMR, qui ne comportait toujours qu'une seule injection. En 1976, la seule souche autorisée pour la vaccination contre la rougeole aux États-Unis est celle de l'Attenuvax (Edmonston B). C'est en 1989 qu'aux États-Unis une deuxième injection fut reconnue nécessaire.
+
+
+=== Développement mondial ===
+
+
+==== Vaccins non dérivés de la souche Edmonston ====
+En 1966, la République populaire de Chine autorise la vaccination avec un vaccin à virus atténué élaboré à partir d'une souche locale Shangaï 191.
+En 1967, Smorodinstev développe un vaccin à virus atténué à partir de la souche Léningrad-16 qui sera le premier vaccin utilisé dans l'Europe de l'Est.
+Au Japon, les souches utilisées sont CAM-70, AIK-C, TD97, toutes issues de la souche initiale Tanabe.
+
+
+==== Vaccins dérivés de la souche Edmonston ====
+Drago Ikic développe un vaccin à partir d'une souche Edmonston-Zagreb, utilisé en Yougoslavie à partir de 1969.
+Les autorités du Royaume-Uni ne recommandèrent la vaccination contre la rougeole qu'en 1968 après quatre années d'essais. Leur choix se porta sur deux vaccins. Le premier fut le Wellcovax de Wellcome, produit à partir de la souche Beckingham 3 ; il a été retiré du marché en 1969, à la suite de trois cas d'encéphalite post vaccinale dont l'un fut fatal. D'autres encéphalites seront ultérieurement relevées. Le retrait du Wellcovax eut des répercussions ailleurs, comme en Nouvelle-Zélande. Pfizer propose un vaccin inactivé, le Mesavac.
+Le programme anglais de vaccination se poursuit avec un second vaccin de Glaxo, le Mevilin-L, à partir d'une souche différente, mais qui ne peut couvrir tous les besoins : la vaccination est alors réservée à des groupes à risque.
+Au début du XXIe siècle, en Europe Occidentale et au Canada, la souche vaccinale utilisée est la souche Schwartz, dérivée de la souche Edmonston A.
+
+
+== Notes et références ==
+
+
+== Voir aussi ==
+
+
+=== Bibliographie ===
+Hanslik T. et Kernéis S. « La rougeole et l’interniste : une maladie à éliminer ! » La Revue de médecine interne 2010;31(9):593-5.
+Moreau E (2013) Connaissances parentales sur la rougeole et sa vaccination en 2013 (Doctoral dissertation).
+
+
+=== Articles connexes ===
+Jules Comby a laissé son nom à un symptôme médical, le « Signe de Comby », qui est une indication précoce de la rougeole.
+
+
+=== Liens externes ===
+
+Ressources relatives à la santé : Classification internationale des soins primaires DiseasesDB Genetic and Rare Diseases Information Center Medical Subject Headings MedlinePlus NCI Thesaurus PatientLikeMe Store medisinske leksikon WikiSkripta 
+Ressource relative à l'audiovisuel : France 24  
+
+ Portail de la médecine   Portail de la virologie

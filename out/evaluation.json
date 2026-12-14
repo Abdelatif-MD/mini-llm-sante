@@ -1,0 +1,183 @@
+{
+  "text_val": {
+    "loss": 4.181,
+    "perplexite": 65.4
+  },
+  "qa_val": {
+    "loss": 0.55,
+    "perplexite": 1.7
+  },
+  "combinaisons_inedites": {
+    "n": 130,
+    "top1": 1.0,
+    "top3": 1.0
+  },
+  "prompts_manuels": [
+    {
+      "prompt": "fièvre élevée, toux sèche, courbatures",
+      "attendu": "grippe",
+      "top3": [
+        [
+          "grippe",
+          1.0
+        ],
+        [
+          "pneumonie",
+          0.0
+        ],
+        [
+          "paludisme",
+          0.0
+        ]
+      ],
+      "genere": "grippe."
+    },
+    {
+      "prompt": "soif excessive, envie fréquente d'uriner, vision floue",
+      "attendu": "diabète",
+      "top3": [
+        [
+          "diabète",
+          1.0
+        ],
+        [
+          "infection urinaire",
+          0.0
+        ],
+        [
+          "tuberculose",
+          0.0
+        ]
+      ],
+      "genere": "diabète."
+    },
+    {
+      "prompt": "brûlure en urinant, urines troubles",
+      "attendu": "infection urinaire",
+      "top3": [
+        [
+          "infection urinaire",
+          1.0
+        ],
+        [
+          "hépatite",
+          0.0
+        ],
+        [
+          "ulcère gastrique",
+          0.0
+        ]
+      ],
+      "genere": "infection urinaire."
+    },
+    {
+      "prompt": "douleur d'un côté de la tête, gêne à la lumière, nausées",
+      "attendu": "migraine",
+      "top3": [
+        [
+          "migraine",
+          0.98
+        ],
+        [
+          "méningite",
+          0.02
+        ],
+        [
+          "accident vasculaire cérébral",
+          0.0
+        ]
+      ],
+      "genere": "migraine."
+    },
+    {
+      "prompt": "douleur forte dans la poitrine, sueurs froides, douleur dans le bras gauche",
+      "attendu": "infarctus du myocarde",
+      "top3": [
+        [
+          "infarctus du myocarde",
+          1.0
+        ],
+        [
+          "asthme",
+          0.0
+        ],
+        [
+          "accident vasculaire cérébral",
+          0.0
+        ]
+      ],
+      "genere": "infarctus du myocarde."
+    },
+    {
+      "prompt": "j'ai de la diarrhée et je vomis",
+      "attendu": "gastro-entérite",
+      "top3": [
+        [
+          "gastro-entérite",
+          0.79
+        ],
+        [
+          "intoxication alimentaire",
+          0.07
+        ],
+        [
+          "ulcère gastrique",
+          0.03
+        ]
+      ],
+      "genere": "gastro-entérite."
+    },
+    {
+      "prompt": "mal à la tête et je tousse beaucoup",
+      "attendu": null,
+      "top3": [
+        [
+          "rougeole",
+          0.25
+        ],
+        [
+          "tuberculose",
+          0.16
+        ],
+        [
+          "méningite",
+          0.11
+        ]
+      ],
+      "genere": ""
+    },
+    {
+      "prompt": "mon genou me fait mal quand je marche",
+      "attendu": "arthrose",
+      "top3": [
+        [
+          "rougeole",
+          0.14
+        ],
+        [
+          "allergie saisonnière",
+          0.09
+        ],
+        [
+          "reflux gastro-œsophagien",
+          0.09
+        ]
+      ],
+      "genere": ""
+    }
+  ],
+  "texte_libre": [
+    {
+      "prompt": "Le diabète est",
+      "suite": " la rougeole est la cause de l'infarctus du myocarde."
+    },
+    {
+      "prompt": "La grippe se transmet",
+      "suite": "tre en Europe et en hivernale, les femmes enceintes et les plus fréquentes et les plus précis chez les femmes que les femmes enceintes. Les symptômes sont plus élevés de 65 ans."
+    },
+    {
+      "prompt": "Les symptômes de l'asthme",
+      "suite": " se réanimation, les troubles psychologiques comme des troubles de l'humeur au cours du système immunitaire. Les causes sont impliqués dans la dépression et le tabac."
+    }
+  ]
+}
